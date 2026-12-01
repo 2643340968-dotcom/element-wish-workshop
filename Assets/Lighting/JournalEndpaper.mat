@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: JournalEndpaper
+  m_Shader: {fileID: 4800000, guid: 4d9855d37d4ce934bab47d8cb69b5638, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 5a9adfc7c0df48244a86fcc3263da20a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _UseLining: 1
+    m_Colors:
+    - _Across: {r: -3.401359, g: -0.0000015370005, b: 0.0000066877597, a: 0.5000003}
+    - _Along: {r: -0.0000012652376, g: 2.7624307, b: 0.0000011856093, a: 0.49999934}
+    - _Extent: {r: 0.2534281, g: 0.31204414, b: 0, a: 0}
+    - _Outside: {r: 0.0000019799918, g: -0.00000055134296, b: 1, a: 0}
+    - _RepairColor: {r: 0.9098039, g: 0.50980395, b: 0.49411765, a: 1}
+  m_BuildTextureStacks: []

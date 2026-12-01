@@ -1,0 +1,466 @@
+{
+  "materials": [
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Ice shadow 1",
+      "texture": "",
+      "color": [
+        0.22696587443351746,
+        0.5457244515419006,
+        0.6938717365264893,
+        1
+      ],
+      "roughness": 0.6000000238418579,
+      "metallic": 0,
+      "emission": [
+        0.010213464755354895,
+        0.02455760129521689,
+        0.031224229384431368,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Ice shadow 2",
+      "texture": "",
+      "color": [
+        0.2917706370353699,
+        0.34670406579971313,
+        0.5840784311294556,
+        1
+      ],
+      "roughness": 0.6000000238418579,
+      "metallic": 0,
+      "emission": [
+        0.0131296791883182,
+        0.015601683580942272,
+        0.026283530445239123,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Ice shadow 3",
+      "texture": "",
+      "color": [
+        0.35640013217926025,
+        0.6514056324958801,
+        0.7454041838645935,
+        1
+      ],
+      "roughness": 0.6000000238418579,
+      "metallic": 0,
+      "emission": [
+        0.01603800658535981,
+        0.029313254627118646,
+        0.033543189606793256,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Ice shadow 4",
+      "texture": "",
+      "color": [
+        0.46207699179649353,
+        0.4507857859134674,
+        0.7011018991470337,
+        1
+      ],
+      "roughness": 0.6000000238418579,
+      "metallic": 0,
+      "emission": [
+        0.020793465457100258,
+        0.020285361172173833,
+        0.031549586715284406,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Prism 1",
+      "texture": "",
+      "color": [
+        0.7758222222328186,
+        0.9559733271598816,
+        0.9046611785888672,
+        1
+      ],
+      "roughness": 0.5600000023841858,
+      "metallic": 0.017999999225139618,
+      "emission": [
+        0.0659448895834287,
+        0.0812577336632967,
+        0.07689620098888383,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Prism 2",
+      "texture": "",
+      "color": [
+        0.47353148460388184,
+        0.8468732237815857,
+        0.7681511640548706,
+        1
+      ],
+      "roughness": 0.5600000023841858,
+      "metallic": 0.017999999225139618,
+      "emission": [
+        0.040250176614700095,
+        0.07198422477859845,
+        0.06529284963144466,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Prism 3",
+      "texture": "",
+      "color": [
+        0.4910208582878113,
+        0.7379103899002075,
+        0.9734452962875366,
+        1
+      ],
+      "roughness": 0.5600000023841858,
+      "metallic": 0.017999999225139618,
+      "emission": [
+        0.041736773393470816,
+        0.06272238380126094,
+        0.08274285105476853,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Prism 4",
+      "texture": "",
+      "color": [
+        0.6795424818992615,
+        0.577580451965332,
+        0.8962693810462952,
+        1
+      ],
+      "roughness": 0.5600000023841858,
+      "metallic": 0.017999999225139618,
+      "emission": [
+        0.05776111156899555,
+        0.04909433893345039,
+        0.07618289819026236,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Prism 5",
+      "texture": "",
+      "color": [
+        0.8148465752601624,
+        0.8962693810462952,
+        0.672443151473999,
+        1
+      ],
+      "roughness": 0.5600000023841858,
+      "metallic": 0.017999999225139618,
+      "emission": [
+        0.06926195962564341,
+        0.07618289819026236,
+        0.057157668476500945,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Prism 6",
+      "texture": "",
+      "color": [
+        1,
+        0.8468732237815857,
+        0.6239603757858276,
+        1
+      ],
+      "roughness": 0.5600000023841858,
+      "metallic": 0.017999999225139618,
+      "emission": [
+        0.08500000089406967,
+        0.07198422477859845,
+        0.0530366324996594,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Prism 7",
+      "texture": "",
+      "color": [
+        0.423267662525177,
+        0.6239603757858276,
+        0.8962693810462952,
+        1
+      ],
+      "roughness": 0.5600000023841858,
+      "metallic": 0.017999999225139618,
+      "emission": [
+        0.035977751693070825,
+        0.0530366324996594,
+        0.07618289819026236,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Prism 8",
+      "texture": "",
+      "color": [
+        0.8468732237815857,
+        0.6514056324958801,
+        0.838798999786377,
+        1
+      ],
+      "roughness": 0.5600000023841858,
+      "metallic": 0.017999999225139618,
+      "emission": [
+        0.07198422477859845,
+        0.05536947934455183,
+        0.07129791573178679,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Prism 9",
+      "texture": "",
+      "color": [
+        0.6938717365264893,
+        0.9046611785888672,
+        1,
+        1
+      ],
+      "roughness": 0.5600000023841858,
+      "metallic": 0.017999999225139618,
+      "emission": [
+        0.05897909822512126,
+        0.07689620098888383,
+        0.08500000089406967,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Prism 10",
+      "texture": "",
+      "color": [
+        0.637596845626831,
+        0.8549926280975342,
+        0.7083757519721985,
+        1
+      ],
+      "roughness": 0.5600000023841858,
+      "metallic": 0.017999999225139618,
+      "emission": [
+        0.05419573244833664,
+        0.07267437415271338,
+        0.06021193955097415,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Prism 11",
+      "texture": "",
+      "color": [
+        0.5028864741325378,
+        0.7912979125976562,
+        0.8549926280975342,
+        1
+      ],
+      "roughness": 0.5600000023841858,
+      "metallic": 0.017999999225139618,
+      "emission": [
+        0.04274535075088126,
+        0.06726032327827625,
+        0.07267437415271338,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Smoky quartz",
+      "texture": "",
+      "color": [
+        0.22322796285152435,
+        0.20863686501979828,
+        0.25015828013420105,
+        1
+      ],
+      "roughness": 0.7799999713897705,
+      "metallic": 0,
+      "emission": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "emissionStrength": 0,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Crystal ink",
+      "texture": "",
+      "color": [
+        0.13013647496700287,
+        0.11443537473678589,
+        0.16513219475746155,
+        1
+      ],
+      "roughness": 0.6600000262260437,
+      "metallic": 0,
+      "emission": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "emissionStrength": 0,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Porcelain",
+      "texture": "",
+      "color": [
+        0.9046611785888672,
+        0.9559733271598816,
+        0.9215818643569946,
+        1
+      ],
+      "roughness": 0.550000011920929,
+      "metallic": 0,
+      "emission": [
+        0.05427966950208685,
+        0.05735839834753276,
+        0.055294910625482085,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Starlight 1",
+      "texture": "",
+      "color": [
+        0.09084171056747437,
+        0.715693473815918,
+        0.5906188488006592,
+        1
+      ],
+      "roughness": 0.5299999713897705,
+      "metallic": 0,
+      "emission": [
+        0.018168342384224268,
+        0.14313869689611636,
+        0.11812377152031317,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Starlight 2",
+      "texture": "",
+      "color": [
+        1,
+        0.6307571530342102,
+        0.07818742096424103,
+        1
+      ],
+      "roughness": 0.5299999713897705,
+      "metallic": 0,
+      "emission": [
+        0.20000000298023224,
+        0.12615143248664484,
+        0.015637484425864878,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Starlight 3",
+      "texture": "",
+      "color": [
+        0.838798999786377,
+        0.31854677200317383,
+        0.6583748459815979,
+        1
+      ],
+      "roughness": 0.5299999713897705,
+      "metallic": 0,
+      "emission": [
+        0.1677598024570912,
+        0.06370935534997813,
+        0.13167497115842952,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    },
+    {
+      "model": "C_Crystal",
+      "name": "Carbon | Starlight 4",
+      "texture": "",
+      "color": [
+        0.3762621283531189,
+        0.44520118832588196,
+        0.8631572127342224,
+        1
+      ],
+      "roughness": 0.5299999713897705,
+      "metallic": 0,
+      "emission": [
+        0.0752524267919723,
+        0.08904023899197933,
+        0.17263144511925343,
+        1
+      ],
+      "emissionStrength": 1,
+      "transmission": 0
+    }
+  ]
+}
